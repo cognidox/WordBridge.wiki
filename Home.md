@@ -1,3 +1,5 @@
+# WordBridge Wiki
+
 **WordPress or Joomla? Don't make me choose!**
 
 WordBridge allows you to use WordPress to write and manage your blogs, then publish them automatically to a Joomla website using this easy-to-configure component. You get all the best features of WordPress for blogging, and all the best features of Joomla for web content management.
