@@ -11,7 +11,7 @@ If desired, you can even merge different WordPress blogs into one site.
 Once WordBridge is managing the blogs on your Joomla site it can make direct calls to WordPress tools to display by category or tag. You can search the blog contents. It supports all the links that your WordPress blog provides, such as add comment, like on Facebook, send a Tweet and so on. It uses SEO-friendly URL links too.
 
 ## More Documentation
-     * Installation and configuration tutorial video    << Link to CogniDox when ready
+     * [Installation and configuration tutorial video](http://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf)
 
 ## Please Rate & Review!
 We'd really appreciate your review and ranking of this software on the [Joomla Extensions Directory](http://extensions.joomla.org/extensions/news-production/blog/17095) website. It helps us to spread the message.
