@@ -2,16 +2,15 @@
 
 **WordPress or Joomla? Don't make me choose!**
 
-WordBridge allows you to use WordPress to write and manage your blogs, then publish them automatically to a Joomla website using this easy-to-configure component. You get all the best features of WordPress for blogging, and all the best features of Joomla for web content management.
+WordBridge allows you to use WordPress.com to write and manage your blogs, then publish them automatically to a Joomla website using this easy-to-configure component. You get all the best features of WordPress for blogging, and all the best features of Joomla for web content management.
 
 You don't have to use an unfamiliar blog editing tool or a tool in Joomla that resembles WordPress. There's no need for a one-off migration, export or conversion from WordPress. Simply configure WordBridge with your wordpress.com blog address and then all your WordPress edits and posts appear directly on your Joomla site. No need to worry about formatting; posts appear using your Joomla templates and stylesheets. Easy! 
 
 If desired, you can even merge different WordPress blogs into one site.
 
-Once WordBridge is managing the blogs on your Joomla site it can make direct calls to WordPress tools to display by category or tag. You can search the blog contents. It supports all the links that your WordPress blog provides, such as add comment, like on Facebook, send a Tweet and so on. It uses SEO-friendly URL links too.
+Once WordBridge is managing the blogs on your Joomla site it can make direct calls to WordPress tools to display by category or tag. You can search the blog contents. It supports all the links that your WordPress.com blog provides, such as add comment, like on Facebook, send a Tweet and so on. It uses SEO-friendly URL links too.
 
-**Update **- Version 0.4 allows caching to be controlled on a per-blog basis, which solves a problem where links to blog entries were not updating
-
+Update: Version 0.4 allows caching to be controlled on a per-blog basis, which solves a problem where links to blog entries were not updating.
 
 ## More Documentation
      * Installation and configuration tutorial video - [[http://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf]]
