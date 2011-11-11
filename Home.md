@@ -12,7 +12,7 @@ Once WordBridge is managing the blogs on your Joomla site it can make direct cal
 
 Update: Version 0.4 allows caching to be controlled on a per-blog basis, which solves a problem where links to blog entries were not updating.
 
-## WordPress Settings
+## WordPress Settings<a name="WordPressSettings"></a>
 
 Before using WordBridge, ensure that your WordPress blog has the following settings applied:
 
