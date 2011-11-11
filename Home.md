@@ -12,6 +12,15 @@ Once WordBridge is managing the blogs on your Joomla site it can make direct cal
 
 Update: Version 0.4 allows caching to be controlled on a per-blog basis, which solves a problem where links to blog entries were not updating.
 
+## WordPress Settings
+
+Before using WordBridge, ensure that your WordPress blog has the following settings applied:
+
+1. _Syndication feeds show the most recent_, which must match the _Feed count_ setting in the Joomla WordBridge menu settings
+2. _For each article in a feed, show_, must be set to **Full text** to ensure the content from your blog is visible to WordBridge
+
+![WordPress settings](/cognidox/WordBridge/wiki/wordbridge-wordpress-settings.png)
+
 ## More Documentation
      * Installation and configuration tutorial video - [[http://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf]]
 
