@@ -6,3 +6,7 @@
 * **enhancement** - WordPress *more* page breaks are now respected, appearing as a link to "Read the rest of this entry". (GH #22)
 * **enhancement** - Supports self-hosted WordPress installations when used in conjunction with the *WordPress Pro* WordPress plugin. (GH #9)
 * **enhancement** - The Joomla 1.6+ component now shows blog titles enclosed in an HTML *&lt;h2&gt;* element.
+
+## Changes between release 0.3 and 0.4
+
+* **enhancement** - The cache timeout for individual blogs can be controlled through menu parameters
