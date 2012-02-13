@@ -10,7 +10,7 @@ If desired, you can even merge different WordPress blogs into one site.
 
 Once WordBridge is managing the blogs on your Joomla site it can make direct calls to WordPress tools to display by category or tag. You can search the blog contents. It supports all the links that your WordPress.com blog provides, such as add comment, like on Facebook, send a Tweet and so on. It uses SEO-friendly URL links too.
 
-Update: Version 0.4 allows caching to be controlled on a per-blog basis, which solves a problem where links to blog entries were not updating.
+**Update**: Version 0.5 fixes a number of layout bugs, improves support under Windows, handles WordPress page breaks and will support self-hosted WordPress sites when used in conjunction with the WordBridge Pro WordPress plugin. See [Changes](Changes) for a list of all the updates.
 
 ## WordPress Settings<a name="WordPressSettings"></a>
 
