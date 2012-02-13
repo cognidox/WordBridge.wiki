@@ -1,4 +1,4 @@
-## Changes between release 0.4 and 0.5 (unreleased)
+## Changes between release 0.4 and 0.5
 
 * **bug** - When using the Joomla 1.6+ component, search area restrictions were ignored, with results from blogs always being included. (GH #23)
 * **bug** - When running on Windows, dates for posts would not format correctly (GH #18)
