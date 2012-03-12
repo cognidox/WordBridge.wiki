@@ -1,6 +1,6 @@
 # WordBridge Wiki
 
-**WordPress or Joomla? Don't make me choose!**
+**WordPress or Joomla? Don't make me choose!**<a name="Introduction"></a>
 
 WordBridge allows you to use WordPress.com to write and manage your blogs, then publish them automatically to a Joomla website using this easy-to-configure component. You get all the best features of WordPress for blogging, and all the best features of Joomla for web content management.
 
@@ -21,12 +21,39 @@ Before using WordBridge, ensure that your WordPress blog has the following setti
 
 ![WordPress settings](/cognidox/WordBridge/wiki/wordbridge-wordpress-settings.png)
 
-## More Documentation
+## Joomla Template Changes<a name="JoomlaTemplateChanges"></a>
+
+WordBridge does not include any stylesheet information from the WordPress.com site. As a result, images in you bridged blogs may not appear exactly as they do on WordPress.com. To resolve this, add the following CSS to your Joomla site's template styles:
+
+<pre>
+div.wordbridge_content .alignleft, div.wordbridge_content  img.alignleft {
+    display: inline;
+    float: left;
+    margin-right: 24px;
+    margin-top: 4px;
+}
+div.wordbridge_content .alignright, div.wordbridge_content  img.alignright {
+    display: inline;
+    float: right;
+    margin-left: 24px;
+    margin-top: 4px;
+}
+div.wordbridge_content .aligncenter, div.wordbridge_content  img.aligncenter {
+    clear: both;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+div.wordbridge_content img.alignleft, div.wordbridge_content  img.alignright, div.wordbridge_content  img.aligncenter {
+    margin-bottom: 12px;
+}
+</pre> 
+## More Documentation<a name="Documentation"></a>
      * Installation and configuration tutorial video - [[http://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf]]
 
-## Please Rate & Review!
+## Please Rate & Review!<a name="RateAndReview"></a>
 We'd really appreciate your review and ranking of this software on the [Joomla Extensions Directory](http://extensions.joomla.org/extensions/news-production/blog/17095) website. It helps us to spread the message.
 
-## Links
+## Links<a name="Links"></a>
      * Joomla website [[http://www.joomla.org/]]
      * WordPress website [[http://wordpress.com/]]
