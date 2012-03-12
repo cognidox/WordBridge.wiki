@@ -1,4 +1,10 @@
 # WordBridge Wiki
+ * [Introduction](#wiki-Introduction)
+ * [WordPress Settings](#wiki-WordPressSettings)
+ * [Joomla Template Changes](#wiki-JoomlaTemplateChanges)
+ * [More Documentation](#wiki-Documentation)
+ * [Rate & Review](#wiki-RateAndReview)
+ * [Links](#wiki-Links)
 
 **WordPress or Joomla? Don't make me choose!**<a name="Introduction"></a>
 
