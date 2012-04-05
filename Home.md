@@ -1,6 +1,7 @@
 # WordBridge Wiki
  * [Introduction](#wiki-Introduction)
  * [WordPress Settings](#wiki-WordPressSettings)
+ * [Joomla Settings](#wiki-JoomlaSettings)
  * [Joomla Template Changes](#wiki-JoomlaTemplateChanges)
  * [More Documentation](#wiki-Documentation)
  * [Rate & Review](#wiki-RateAndReview)
@@ -26,6 +27,16 @@ Before using WordBridge, ensure that your WordPress blog has the following setti
 2. _For each article in a feed, show_, must be set to **Full text** to ensure the content from your blog is visible to WordBridge
 
 ![WordPress settings](/cognidox/WordBridge/wiki/wordbridge-wordpress-settings.png)
+
+## Joomla Settings<a name="JoomlaSettings"></a>
+
+Adding a link to your WordPress.com site is simply a matter of adding a Joomla menu item that points to your WordPress site. To do this, follow the steps below:
+
+1. Log into your Joomla site as an administrator
+2. From the **Menus** pull down menu, select the menu you want to add your blog link to
+3. Create a new menu item of type **WordBridge - List of blog entries**
+4. In the **WordBridge Settings** section of the menu item, set the **Wordpress blog name** to the name of your WordPress blog. e.g. if your blog is _http://*MyBlog*.wordpress.com_, then the WordBridge blog name is *MyBlog*
+5. Save the menu item 
 
 ## Joomla Template Changes<a name="JoomlaTemplateChanges"></a>
 
