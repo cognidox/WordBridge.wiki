@@ -66,11 +66,13 @@ div.wordbridge_content img.alignleft, div.wordbridge_content  img.alignright, di
 }
 </pre> 
 ## More Documentation<a name="Documentation"></a>
-     * Installation and configuration tutorial video - <https://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf>
+
+* Installation and configuration tutorial video - <https://www.cognidox.com/cognidox/download/VI-402312-TM-LATEST.swf>
 
 ## Please Rate & Review!<a name="RateAndReview"></a>
 We'd really appreciate your review and ranking of this software on the [Joomla Extensions Directory](http://extensions.joomla.org/extensions/news-production/blog/17095) website. It helps us to spread the message.
 
 ## Links<a name="Links"></a>
-     * Joomla website [[http://www.joomla.org/]]
-     * WordPress website [[http://wordpress.com/]]
+
+* Joomla website [[http://www.joomla.org/]]
+* WordPress website [[http://wordpress.com/]]
